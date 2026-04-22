@@ -620,6 +620,20 @@ export default function ConsciousnessVectors(){
       {/* Sparkline label */}
       <div style={{position:"absolute",bottom:68,left:"50%",transform:"translateX(-50%)",fontSize:10,color:"#7dd8ffcc",letterSpacing:"0.18em",pointerEvents:"none",textTransform:"uppercase",whiteSpace:"nowrap",textShadow:"0 1px 4px #000"}}>historial de fuerza</div>
 
+      {/* Autor y referencia */}
+      <div style={{position:"absolute",left:"50%",bottom:18,transform:"translateX(-50%)",fontSize:10,color:"#d9ecffcc",textAlign:"center",lineHeight:1.7,background:"#050b14b8",border:"1px solid #7dd8ff33",borderRadius:6,padding:"7px 12px",backdropFilter:"blur(6px)",zIndex:11}}>
+        <span>Si quieres saber mas sobre el tema y libros, da click </span>
+        <a href="https://www.amazon.com/author/s_angeloz" target="_blank" rel="noopener noreferrer" style={{color:"#7dd8ff",textDecoration:"underline",fontWeight:"bold"}}>
+          aqui
+        </a>
+        <div style={{fontSize:9,color:"#a9cfffcc"}}>
+          Copyright abril 2026{" "}
+          <a href="https://www.amazon.com/author/s_angeloz" target="_blank" rel="noopener noreferrer" style={{color:"#9dd9ff",textDecoration:"none"}}>
+            Serge Angeloz
+          </a>
+        </div>
+      </div>
+
       {/* Convergencia */}
       <div style={{position:"absolute",right:20,bottom:30,textAlign:"right",pointerEvents:"none"}}>
         <div style={{fontSize:10,color:"#7dd8ffcc",letterSpacing:"0.18em",marginBottom:6,textTransform:"uppercase",textShadow:"0 1px 4px #000"}}>Convergencia</div>
